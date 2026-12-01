@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **8pm** (874 viewers platform-wide) |
 | Most competition | **10pm** (15.5 shows live at once) |
-| Samples collected | **87** over 28.0 days |
+| Samples collected | **85** over 27.6 days |
 
 ## When to stream
 
@@ -16,7 +16,7 @@ Viewers per competing show, by day and hour. Denser blocks are better slots — 
 
 ```
      12a   3a    6a    9a    12p   3p    6p    9p
-Mon          ··        ····        ░░    ▒▒    ▓▓  ▒▒
+Mon          ··        ····        ░░          ▓▓  ▒▒
 Tue    ░░          ··  ··░░░░      ░░▒▒  ▒▒▓▓██▓▓    
 Wed      ··      ··          ░░      ▒▒  ▒▒▓▓      ▓▓
 Thu    ░░            ··    ··  ░░      ▒▒▒▒  ██      
@@ -39,7 +39,7 @@ Sun    ··  ··        ··  ░░░░        ▒▒      ██▓▓▓�
 
 ```
 12am  █                      0
- 1am  ██████                 15.7
+ 1am  ██████                 16.4
  2am  ████                   11.0
  3am  ██                     6.0
  4am  ████                   10.2
@@ -48,7 +48,7 @@ Sun    ··  ··        ··  ░░░░        ▒▒      ██▓▓▓�
  7am  ██                     6.0
  8am  ████                   10.0
  9am  ████                   11.2
-10am  █████                  14.6
+10am  ██████                 15.2
 11am  ██████████             27.1
 12pm  █████████              24.7
  1pm  █████████              24.7
@@ -56,7 +56,7 @@ Sun    ··  ··        ··  ░░░░        ▒▒      ██▓▓▓�
  3pm  ████████               22.5
  4pm  ████████████           33.8
  5pm  ████████████           34.4
- 6pm  █████████████          35.8
+ 6pm  █████████████          35.5
  7pm  ████████████████       44.0
  8pm  ██████████████████████ 60.7
  9pm  █████████████████      48.1
@@ -68,19 +68,19 @@ Sun    ··  ··        ··  ░░░░        ▒▒      ██▓▓▓�
 
 | # | Streamer | Category | Peak | Avg | |
 |--:|---|---|--:|--:|---|
-| 1 | `pristinepulls` | Sports Cards | 286 | 49.4 | `████████████████` |
-| 2 | `sneakerstacks` | Sneakers | 285 | 51.7 | `████████████████` |
-| 3 | `buckeyebreaks` | Sports Cards | 213 | 37.2 | `████████████` |
+| 1 | `pristinepulls` | Sports Cards | 286 | 50.3 | `████████████████` |
+| 2 | `sneakerstacks` | Sneakers | 285 | 50.7 | `████████████████` |
+| 3 | `buckeyebreaks` | Sports Cards | 213 | 37.6 | `████████████` |
 | 4 | `funkofinds` | Pop Culture | 210 | 37.4 | `████████████` |
-| 5 | `slabsanddabs` | Trading Cards | 206 | 42.2 | `████████████` |
-| 6 | `vintagevault614` | Sports Cards | 182 | 31.1 | `██████████` |
-| 7 | `midwestmemorabilia` | Sports Cards | 164 | 37.7 | `█████████` |
+| 5 | `slabsanddabs` | Trading Cards | 206 | 43.1 | `████████████` |
+| 6 | `vintagevault614` | Sports Cards | 182 | 30.4 | `██████████` |
+| 7 | `midwestmemorabilia` | Sports Cards | 164 | 38.3 | `█████████` |
 | 8 | `cardvaultbreaks` | Trading Cards | 158 | 47.1 | `█████████` |
-| 9 | `thehobbyhouse` | Trading Cards | 114 | 35.7 | `██████` |
+| 9 | `thehobbyhouse` | Trading Cards | 114 | 36.0 | `██████` |
 | 10 | `pokeprospector` | Pokemon | 113 | 37.1 | `██████` |
-| 11 | `comiccryptllc` | Comics | 112 | 34.7 | `██████` |
-| 12 | `gradedgoods` | Pokemon | 112 | 47.5 | `██████` |
-| 13 | `charizardcorner` | Pokemon | 112 | 36.6 | `██████` |
+| 11 | `comiccryptllc` | Comics | 112 | 35.2 | `██████` |
+| 12 | `charizardcorner` | Pokemon | 112 | 36.6 | `██████` |
+| 13 | `gradedgoods` | Pokemon | 112 | 48.8 | `██████` |
 | 14 | `coinsbykyle` | Coins | 102 | 36.8 | `██████` |
 | 15 | `thecardcave` | Trading Cards | 99 | 33.1 | `██████` |
 
@@ -88,14 +88,14 @@ Sun    ··  ··        ··  ░░░░        ▒▒      ██▓▓▓�
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,617 | `██████████████████` |
-| Sports Cards | 6,018 | `████████████████` |
-| Pokemon | 3,982 | `███████████` |
-| Sneakers | 1,759 | `█████` |
+| Trading Cards | 6,533 | `██████████████████` |
+| Sports Cards | 5,899 | `████████████████` |
+| Pokemon | 3,932 | `███████████` |
+| Sneakers | 1,622 | `████` |
 | Pop Culture | 1,458 | `████` |
 | Coins | 1,400 | `████` |
-| Comics | 1,110 | `███` |
+| Comics | 1,127 | `███` |
 
 ---
 
-<sub>Updated 2026-11-30 15:19 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-01 06:47 UTC · times shown in America/New_York · demo data</sub>
