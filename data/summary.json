@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T04:59:17+00:00",
+ "generated": "2026-12-08T18:13:20+00:00",
  "tz": "America/New_York",
  "samples": 74,
- "days_covered": 27.7,
+ "days_covered": 27.9,
  "grid": [
   {
    "d": 0,
@@ -255,10 +255,10 @@
   {
    "d": 1,
    "h": 7,
-   "n": 1,
-   "shows": 1.0,
-   "viewers": 10.0,
-   "vps": 10.0
+   "n": 0,
+   "shows": 0,
+   "viewers": 0,
+   "vps": 0
   },
   {
    "d": 1,
@@ -303,10 +303,10 @@
   {
    "d": 1,
    "h": 13,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 4.0,
+   "viewers": 52.0,
+   "vps": 13.0
   },
   {
    "d": 1,
@@ -1401,10 +1401,10 @@
   },
   {
    "h": 7,
-   "n": 2,
-   "shows": 1.5,
-   "viewers": 9.0,
-   "vps": 6.0
+   "n": 1,
+   "shows": 2.0,
+   "viewers": 8.0,
+   "vps": 4.0
   },
   {
    "h": 8,
@@ -1443,10 +1443,10 @@
   },
   {
    "h": 13,
-   "n": 3,
-   "shows": 5.3,
-   "viewers": 131.0,
-   "vps": 24.7
+   "n": 4,
+   "shows": 5.0,
+   "viewers": 111.2,
+   "vps": 22.2
   },
   {
    "h": 14,
@@ -1531,14 +1531,14 @@
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 285,
-   "avg": 50.5,
-   "shows": 32
+   "avg": 49.1,
+   "shows": 33
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 210,
-   "avg": 38.6,
+   "avg": 38.8,
    "shows": 35
   },
   {
@@ -1552,8 +1552,8 @@
    "name": "cardvaultbreaks",
    "category": "Trading Cards",
    "peak": 158,
-   "avg": 49.1,
-   "shows": 30
+   "avg": 48.2,
+   "shows": 31
   },
   {
    "name": "gradedgoods",
@@ -1629,7 +1629,7 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 5319
+   "viewers": 5351
   },
   {
    "name": "Sports Cards",
@@ -1641,11 +1641,11 @@
   },
   {
    "name": "Sneakers",
-   "viewers": 1616
+   "viewers": 1621
   },
   {
    "name": "Pop Culture",
-   "viewers": 1352
+   "viewers": 1357
   },
   {
    "name": "Coins",
