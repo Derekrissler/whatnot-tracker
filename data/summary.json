@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T01:58:49+00:00",
+ "generated": "2026-12-13T15:55:15+00:00",
  "tz": "America/New_York",
- "samples": 66,
+ "samples": 65,
  "days_covered": 27.8,
  "grid": [
   {
@@ -1167,10 +1167,10 @@
   {
    "d": 6,
    "h": 1,
-   "n": 2,
-   "shows": 3.5,
-   "viewers": 34.0,
-   "vps": 9.7
+   "n": 1,
+   "shows": 3.0,
+   "viewers": 25.0,
+   "vps": 8.3
   },
   {
    "d": 6,
@@ -1241,8 +1241,8 @@
    "h": 10,
    "n": 1,
    "shows": 4.0,
-   "viewers": 75.0,
-   "vps": 18.8
+   "viewers": 83.0,
+   "vps": 20.8
   },
   {
    "d": 6,
@@ -1359,10 +1359,10 @@
   },
   {
    "h": 1,
-   "n": 4,
-   "shows": 3.0,
-   "viewers": 35.8,
-   "vps": 11.9
+   "n": 3,
+   "shows": 2.7,
+   "viewers": 33.3,
+   "vps": 12.3
   },
   {
    "h": 2,
@@ -1424,8 +1424,8 @@
    "h": 10,
    "n": 4,
    "shows": 3.5,
-   "viewers": 48.0,
-   "vps": 13.7
+   "viewers": 50.0,
+   "vps": 14.3
   },
   {
    "h": 11,
@@ -1524,15 +1524,15 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 44.4,
-   "shows": 30
+   "avg": 45.3,
+   "shows": 29
   },
   {
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 285,
-   "avg": 53.2,
-   "shows": 29
+   "avg": 51.7,
+   "shows": 30
   },
   {
    "name": "funkofinds",
@@ -1545,8 +1545,8 @@
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 182,
-   "avg": 32.4,
-   "shows": 33
+   "avg": 33.2,
+   "shows": 32
   },
   {
    "name": "charizardcorner",
@@ -1566,7 +1566,7 @@
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 49.1,
+   "avg": 49.4,
    "shows": 29
   },
   {
@@ -1580,29 +1580,22 @@
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 114,
-   "avg": 34.4,
-   "shows": 29
+   "avg": 34.8,
+   "shows": 28
   },
   {
    "name": "slabsanddabs",
    "category": "Trading Cards",
    "peak": 113,
-   "avg": 35.6,
-   "shows": 30
+   "avg": 36.4,
+   "shows": 29
   },
   {
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 108,
-   "avg": 44.2,
-   "shows": 26
-  },
-  {
-   "name": "buckeyebreaks",
-   "category": "Sports Cards",
-   "peak": 102,
-   "avg": 36.5,
-   "shows": 29
+   "avg": 44.0,
+   "shows": 27
   },
   {
    "name": "coinsbykyle",
@@ -1610,6 +1603,13 @@
    "peak": 102,
    "avg": 43.9,
    "shows": 24
+  },
+  {
+   "name": "buckeyebreaks",
+   "category": "Sports Cards",
+   "peak": 102,
+   "avg": 37.1,
+   "shows": 28
   },
   {
    "name": "comiccryptllc",
@@ -1629,19 +1629,19 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 5604
+   "viewers": 5597
   },
   {
    "name": "Sports Cards",
-   "viewers": 4354
+   "viewers": 4309
   },
   {
    "name": "Pokemon",
-   "viewers": 3467
+   "viewers": 3477
   },
   {
    "name": "Sneakers",
-   "viewers": 1544
+   "viewers": 1551
   },
   {
    "name": "Pop Culture",
