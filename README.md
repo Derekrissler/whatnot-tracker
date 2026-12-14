@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| Biggest audience | **8pm** (821 viewers platform-wide) |
-| Most competition | **8pm** (15.4 shows live at once) |
-| Samples collected | **65** over 27.8 days |
+| Biggest audience | **9pm** (785 viewers platform-wide) |
+| Most competition | **8pm** (15.2 shows live at once) |
+| Samples collected | **64** over 27.9 days |
 
 ## When to stream
 
@@ -16,13 +16,13 @@ Viewers per competing show, by day and hour. Denser blocks are better slots — 
 
 ```
      12a   3a    6a    9a    12p   3p    6p    9p
-Mon          ··        ····        ░░          ██  ▓▓
-Tue    ░░              ··░░    ··        ▒▒▓▓    ██  
-Wed  ▒▒  ··      ··          ░░      ▒▒    ▓▓      ▓▓
-Thu      ··          ··        ▒▒      ▒▒    ██      
-Fri    ··  ··░░            ░░  ▒▒░░        ▓▓▒▒▓▓    
-Sat          ····  ··        ▒▒    ▒▒▓▓  ▒▒  ▓▓  ██  
-Sun    ··            ░░  ░░░░        ▒▒      ████▓▓  
+Mon    ░░    ··        ····        ░░          ██  ▓▓
+Tue    ░░              ░░░░    ░░        ▒▒▓▓    ██  
+Wed  ▒▒  ··      ··          ░░      ▒▒    ▓▓      ██
+Thu      ··          ··        ▓▓      ▒▒    ██      
+Fri    ··  ··░░            ░░  ▒▒░░        ▓▓▓▓██    
+Sat          ····  ··        ▒▒    ▒▒▓▓  ▓▓  ██  ██  
+Sun    ··            ░░  ░░░░        ▒▒        ██▓▓  
 
      low  · ░ ▒ ▓ █  high
 ```
@@ -39,7 +39,7 @@ Sun    ··            ░░  ░░░░        ▒▒      ████▓�
 
 ```
 12am  ███████████            26.8
- 1am  █████                  12.3
+ 1am  █████                  12.6
  2am  ███                    7.0
  3am  ██                     4.0
  4am  ███                    8.0
@@ -54,11 +54,11 @@ Sun    ··            ░░  ░░░░        ▒▒      ████▓�
  1pm  █████████████          30.8
  2pm  ████████               19.2
  3pm  ███████████            25.5
- 4pm  ██████████████         35.1
+ 4pm  ██████████████         34.1
  5pm  ████████████           29.5
  6pm  ██████████████         35.1
  7pm  ██████████████████     44.3
- 8pm  ██████████████████████ 53.3
+ 8pm  █████████████████████  49.9
  9pm  ██████████████████████ 53.4
 10pm  █████████████████████  50.5
 11pm  ████████████████████   47.8
@@ -68,34 +68,34 @@ Sun    ··            ░░  ░░░░        ▒▒      ████▓�
 
 | # | Streamer | Category | Peak | Avg | |
 |--:|---|---|--:|--:|---|
-| 1 | `pristinepulls` | Sports Cards | 286 | 45.3 | `████████████████` |
-| 2 | `sneakerstacks` | Sneakers | 285 | 51.7 | `████████████████` |
-| 3 | `funkofinds` | Pop Culture | 210 | 38.2 | `████████████` |
-| 4 | `vintagevault614` | Sports Cards | 182 | 33.2 | `██████████` |
-| 5 | `charizardcorner` | Pokemon | 172 | 39.1 | `██████████` |
-| 6 | `cardvaultbreaks` | Trading Cards | 158 | 52.9 | `█████████` |
-| 7 | `gradedgoods` | Pokemon | 157 | 49.4 | `█████████` |
-| 8 | `pokeprospector` | Pokemon | 123 | 39.5 | `███████` |
-| 9 | `thehobbyhouse` | Trading Cards | 114 | 34.8 | `██████` |
-| 10 | `slabsanddabs` | Trading Cards | 113 | 36.4 | `██████` |
-| 11 | `ripcityrips` | Trading Cards | 108 | 44.0 | `██████` |
-| 12 | `coinsbykyle` | Coins | 102 | 43.9 | `██████` |
-| 13 | `buckeyebreaks` | Sports Cards | 102 | 37.1 | `██████` |
-| 14 | `comiccryptllc` | Comics | 86 | 31.9 | `█████` |
-| 15 | `midwestmemorabilia` | Sports Cards | 83 | 31.9 | `█████` |
+| 1 | `pristinepulls` | Sports Cards | 286 | 45.7 | `████████████████` |
+| 2 | `funkofinds` | Pop Culture | 210 | 37.4 | `████████████` |
+| 3 | `sneakerstacks` | Sneakers | 205 | 45.0 | `███████████` |
+| 4 | `charizardcorner` | Pokemon | 172 | 38.8 | `██████████` |
+| 5 | `cardvaultbreaks` | Trading Cards | 158 | 52.3 | `█████████` |
+| 6 | `gradedgoods` | Pokemon | 157 | 49.7 | `█████████` |
+| 7 | `pokeprospector` | Pokemon | 123 | 37.8 | `███████` |
+| 8 | `slabsanddabs` | Trading Cards | 113 | 36.4 | `██████` |
+| 9 | `ripcityrips` | Trading Cards | 108 | 43.7 | `██████` |
+| 10 | `buckeyebreaks` | Sports Cards | 102 | 37.3 | `██████` |
+| 11 | `coinsbykyle` | Coins | 102 | 43.3 | `██████` |
+| 12 | `thehobbyhouse` | Trading Cards | 101 | 31.8 | `██████` |
+| 13 | `vintagevault614` | Sports Cards | 97 | 28.1 | `█████` |
+| 14 | `comiccryptllc` | Comics | 86 | 32.4 | `█████` |
+| 15 | `thecardcave` | Trading Cards | 80 | 36.5 | `████` |
 
 ## Where the audience is
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 5,597 | `██████████████████` |
-| Sports Cards | 4,309 | `██████████████` |
-| Pokemon | 3,477 | `███████████` |
-| Sneakers | 1,551 | `█████` |
-| Pop Culture | 1,185 | `████` |
-| Coins | 1,054 | `███` |
-| Comics | 893 | `███` |
+| Trading Cards | 5,347 | `██████████████████` |
+| Sports Cards | 3,899 | `█████████████` |
+| Pokemon | 3,308 | `███████████` |
+| Sneakers | 1,259 | `████` |
+| Pop Culture | 1,086 | `████` |
+| Coins | 952 | `███` |
+| Comics | 875 | `███` |
 
 ---
 
-<sub>Updated 2026-12-13 15:55 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-14 06:23 UTC · times shown in America/New_York · demo data</sub>
