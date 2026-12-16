@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:15:01+00:00",
+ "generated": "2026-12-16T13:28:11+00:00",
  "tz": "America/New_York",
  "samples": 61,
  "days_covered": 27.8,
@@ -407,10 +407,10 @@
   {
    "d": 2,
    "h": 2,
-   "n": 1,
-   "shows": 1.0,
-   "viewers": 11.0,
-   "vps": 11.0
+   "n": 0,
+   "shows": 0,
+   "viewers": 0,
+   "vps": 0
   },
   {
    "d": 2,
@@ -455,10 +455,10 @@
   {
    "d": 2,
    "h": 8,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 2.0,
+   "viewers": 27.0,
+   "vps": 13.5
   },
   {
    "d": 2,
@@ -1366,10 +1366,10 @@
   },
   {
    "h": 2,
-   "n": 3,
+   "n": 2,
    "shows": 1.0,
-   "viewers": 7.0,
-   "vps": 7.0
+   "viewers": 5.0,
+   "vps": 5.0
   },
   {
    "h": 3,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 3,
+   "n": 4,
    "shows": 2.0,
-   "viewers": 31.7,
-   "vps": 15.8
+   "viewers": 30.5,
+   "vps": 15.2
   },
   {
    "h": 9,
@@ -1531,8 +1531,8 @@
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 210,
-   "avg": 40.7,
-   "shows": 28
+   "avg": 39.4,
+   "shows": 29
   },
   {
    "name": "sneakerstacks",
@@ -1559,8 +1559,8 @@
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 50.4,
-   "shows": 27
+   "avg": 49.5,
+   "shows": 28
   },
   {
    "name": "pokeprospector",
@@ -1608,8 +1608,8 @@
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 97,
-   "avg": 29.5,
-   "shows": 30
+   "avg": 30.1,
+   "shows": 29
   },
   {
    "name": "comiccryptllc",
@@ -1633,15 +1633,15 @@
   },
   {
    "name": "Sports Cards",
-   "viewers": 3909
+   "viewers": 3898
   },
   {
    "name": "Pokemon",
-   "viewers": 3281
+   "viewers": 3305
   },
   {
    "name": "Pop Culture",
-   "viewers": 1139
+   "viewers": 1142
   },
   {
    "name": "Sneakers",
