@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (798 viewers platform-wide) |
 | Most competition | **9pm** (15.0 shows live at once) |
-| Samples collected | **64** over 28.0 days |
+| Samples collected | **64** over 27.9 days |
 
 ## When to stream
 
@@ -21,7 +21,7 @@ Tue    ░░              ░░      ░░          ▓▓  ▓▓██
 Wed  ▒▒          ··  ░░      ▒▒      ▒▒▒▒      ██  ██
 Thu      ··          ··      ░░      ▒▒▒▒    ██      
 Fri    ··  ··          ··  ░░  ▓▓░░▒▒      ▓▓▓▓██    
-Sat          ····  ··        ▒▒    ▒▒▓▓  ▓▓  ██  ██  
+Sat      ··  ····  ··        ▒▒    ▒▒▓▓  ▓▓  ██  ██  
 Sun    ··            ░░  ░░░░        ▒▒        ██▓▓  
 
      low  · ░ ▒ ▓ █  high
@@ -33,14 +33,14 @@ Sun    ··            ░░  ░░░░        ▒▒        ██▓▓
 | Thu 8pm | 51.0 | 14.0 | 714 |
 | Sun 10pm | 43.5 | 15.5 | 674 |
 | Mon 11pm | 39.2 | 8.0 | 314 |
-| Fri 8pm | 36.3 | 13.0 | 472 |
+| Sun 4pm | 31.2 | 8.0 | 250 |
 
 ## Viewers per show, by hour
 
 ```
 12am  ███████████            26.8
  1am  █████                  12.6
- 2am  ██                     5.0
+ 2am  ███                    6.7
  3am  █                      3.5
  4am  ███                    6.5
  5am  ██                     4.0
@@ -58,7 +58,7 @@ Sun    ··            ░░  ░░░░        ▒▒        ██▓▓
  5pm  █████████████          31.6
  6pm  ████████████████       38.0
  7pm  ███████████████████    45.1
- 8pm  ███████████████████    45.3
+ 8pm  ████████████████████   47.6
  9pm  ██████████████████████ 53.2
 10pm  █████████████████████  50.5
 11pm  █████████████████      42.2
@@ -69,33 +69,33 @@ Sun    ··            ░░  ░░░░        ▒▒        ██▓▓
 | # | Streamer | Category | Peak | Avg | |
 |--:|---|---|--:|--:|---|
 | 1 | `pristinepulls` | Sports Cards | 286 | 38.9 | `████████████████` |
-| 2 | `sneakerstacks` | Sneakers | 200 | 36.9 | `███████████` |
+| 2 | `sneakerstacks` | Sneakers | 200 | 37.4 | `███████████` |
 | 3 | `pokeprospector` | Pokemon | 185 | 46.2 | `██████████` |
-| 4 | `charizardcorner` | Pokemon | 172 | 43.4 | `██████████` |
-| 5 | `cardvaultbreaks` | Trading Cards | 158 | 50.1 | `█████████` |
-| 6 | `gradedgoods` | Pokemon | 157 | 50.7 | `█████████` |
-| 7 | `slabsanddabs` | Trading Cards | 139 | 41.1 | `████████` |
+| 4 | `charizardcorner` | Pokemon | 172 | 42.9 | `██████████` |
+| 5 | `cardvaultbreaks` | Trading Cards | 158 | 48.6 | `█████████` |
+| 6 | `gradedgoods` | Pokemon | 157 | 52.3 | `█████████` |
+| 7 | `slabsanddabs` | Trading Cards | 139 | 41.5 | `████████` |
 | 8 | `funkofinds` | Pop Culture | 132 | 34.0 | `███████` |
-| 9 | `thecardcave` | Trading Cards | 112 | 43.3 | `██████` |
-| 10 | `ripcityrips` | Trading Cards | 108 | 43.4 | `██████` |
-| 11 | `coinsbykyle` | Coins | 103 | 39.8 | `██████` |
-| 12 | `buckeyebreaks` | Sports Cards | 102 | 35.2 | `██████` |
-| 13 | `thehobbyhouse` | Trading Cards | 101 | 36.2 | `██████` |
-| 14 | `comiccryptllc` | Comics | 95 | 36.5 | `█████` |
+| 9 | `thecardcave` | Trading Cards | 112 | 43.8 | `██████` |
+| 10 | `ripcityrips` | Trading Cards | 108 | 42.5 | `██████` |
+| 11 | `coinsbykyle` | Coins | 103 | 40.1 | `██████` |
+| 12 | `buckeyebreaks` | Sports Cards | 102 | 35.7 | `██████` |
+| 13 | `thehobbyhouse` | Trading Cards | 101 | 35.8 | `██████` |
+| 14 | `comiccryptllc` | Comics | 95 | 36.2 | `█████` |
 | 15 | `vintagevault614` | Sports Cards | 80 | 28.7 | `████` |
 
 ## Where the audience is
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,070 | `██████████████████` |
-| Sports Cards | 3,826 | `███████████` |
-| Pokemon | 3,599 | `███████████` |
-| Comics | 1,132 | `███` |
-| Sneakers | 1,070 | `███` |
-| Pop Culture | 1,019 | `███` |
-| Coins | 995 | `███` |
+| Trading Cards | 5,850 | `██████████████████` |
+| Sports Cards | 3,792 | `████████████` |
+| Pokemon | 3,533 | `███████████` |
+| Comics | 1,086 | `███` |
+| Sneakers | 1,046 | `███` |
+| Pop Culture | 985 | `███` |
+| Coins | 963 | `███` |
 
 ---
 
-<sub>Updated 2026-12-19 01:14 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-19 07:50 UTC · times shown in America/New_York · demo data</sub>
