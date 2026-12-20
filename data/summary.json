@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T17:16:00+00:00",
+ "generated": "2026-12-20T21:30:43+00:00",
  "tz": "America/New_York",
- "samples": 65,
- "days_covered": 27.8,
+ "samples": 66,
+ "days_covered": 28.0,
  "grid": [
   {
    "d": 0,
@@ -1287,10 +1287,10 @@
   {
    "d": 6,
    "h": 16,
-   "n": 3,
-   "shows": 8.0,
-   "viewers": 250.0,
-   "vps": 31.2
+   "n": 4,
+   "shows": 7.8,
+   "viewers": 239.5,
+   "vps": 30.7
   },
   {
    "d": 6,
@@ -1464,10 +1464,10 @@
   },
   {
    "h": 16,
-   "n": 6,
-   "shows": 7.7,
-   "viewers": 251.2,
-   "vps": 32.6
+   "n": 7,
+   "shows": 7.6,
+   "viewers": 245.0,
+   "vps": 32.2
   },
   {
    "h": 17,
@@ -1524,15 +1524,15 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 38.6,
-   "shows": 30
+   "avg": 40.0,
+   "shows": 31
   },
   {
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 200,
-   "avg": 36.2,
-   "shows": 31
+   "avg": 35.6,
+   "shows": 32
   },
   {
    "name": "pokeprospector",
@@ -1552,15 +1552,15 @@
    "name": "cardvaultbreaks",
    "category": "Trading Cards",
    "peak": 158,
-   "avg": 48.4,
-   "shows": 30
+   "avg": 47.2,
+   "shows": 31
   },
   {
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 50.6,
-   "shows": 26
+   "avg": 49.3,
+   "shows": 27
   },
   {
    "name": "slabsanddabs",
@@ -1587,8 +1587,8 @@
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 108,
-   "avg": 43.3,
-   "shows": 22
+   "avg": 43.0,
+   "shows": 23
   },
   {
    "name": "coinsbykyle",
@@ -1601,8 +1601,8 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 102,
-   "avg": 34.0,
-   "shows": 30
+   "avg": 33.4,
+   "shows": 31
   },
   {
    "name": "thehobbyhouse",
@@ -1629,15 +1629,15 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 5857
+   "viewers": 5904
   },
   {
    "name": "Sports Cards",
-   "viewers": 3890
+   "viewers": 4019
   },
   {
    "name": "Pokemon",
-   "viewers": 3628
+   "viewers": 3644
   },
   {
    "name": "Comics",
@@ -1645,7 +1645,7 @@
   },
   {
    "name": "Sneakers",
-   "viewers": 1122
+   "viewers": 1138
   },
   {
    "name": "Pop Culture",
@@ -1697,10 +1697,10 @@
    "label": "Sun 4pm",
    "d": 6,
    "h": 16,
-   "n": 3,
-   "shows": 8.0,
-   "viewers": 250.0,
-   "vps": 31.2
+   "n": 4,
+   "shows": 7.8,
+   "viewers": 239.5,
+   "vps": 30.7
   }
  ],
  "busiest_hour": {
