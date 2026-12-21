@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T01:13:42+00:00",
+ "generated": "2026-12-21T08:49:06+00:00",
  "tz": "America/New_York",
  "samples": 66,
- "days_covered": 27.9,
+ "days_covered": 27.8,
  "grid": [
   {
    "d": 0,
@@ -31,9 +31,9 @@
   {
    "d": 0,
    "h": 3,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
+   "n": 1,
+   "shows": 0.0,
+   "viewers": 0.0,
    "vps": 0
   },
   {
@@ -1327,10 +1327,10 @@
   {
    "d": 6,
    "h": 21,
-   "n": 1,
-   "shows": 16.0,
-   "viewers": 880.0,
-   "vps": 55.0
+   "n": 0,
+   "shows": 0,
+   "viewers": 0,
+   "vps": 0
   },
   {
    "d": 6,
@@ -1373,10 +1373,10 @@
   },
   {
    "h": 3,
-   "n": 2,
-   "shows": 1.0,
-   "viewers": 3.5,
-   "vps": 3.5
+   "n": 3,
+   "shows": 0.7,
+   "viewers": 2.3,
+   "vps": 3.3
   },
   {
    "h": 4,
@@ -1499,10 +1499,10 @@
   },
   {
    "h": 21,
-   "n": 5,
-   "shows": 15.0,
-   "viewers": 798.0,
-   "vps": 53.2
+   "n": 4,
+   "shows": 14.8,
+   "viewers": 777.5,
+   "vps": 52.5
   },
   {
    "h": 22,
@@ -1524,136 +1524,136 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 41.2,
-   "shows": 32
+   "avg": 41.0,
+   "shows": 31
   },
   {
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 200,
-   "avg": 35.5,
-   "shows": 32
+   "avg": 35.9,
+   "shows": 31
   },
   {
    "name": "pokeprospector",
    "category": "Pokemon",
    "peak": 185,
-   "avg": 42.3,
-   "shows": 26
+   "avg": 42.4,
+   "shows": 25
   },
   {
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 41.7,
-   "shows": 29
-  },
-  {
-   "name": "cardvaultbreaks",
-   "category": "Trading Cards",
-   "peak": 158,
-   "avg": 46.6,
-   "shows": 31
+   "avg": 40.3,
+   "shows": 28
   },
   {
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 51.8,
-   "shows": 28
+   "avg": 52.7,
+   "shows": 27
   },
   {
    "name": "slabsanddabs",
    "category": "Trading Cards",
    "peak": 139,
-   "avg": 43.6,
-   "shows": 31
+   "avg": 44.4,
+   "shows": 30
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 35.8,
+   "avg": 36.6,
+   "shows": 29
+  },
+  {
+   "name": "cardvaultbreaks",
+   "category": "Trading Cards",
+   "peak": 120,
+   "avg": 42.9,
    "shows": 30
   },
   {
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 47.2,
-   "shows": 26
+   "avg": 47.0,
+   "shows": 25
   },
   {
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 108,
-   "avg": 43.5,
-   "shows": 24
+   "avg": 41.8,
+   "shows": 23
   },
   {
    "name": "coinsbykyle",
    "category": "Coins",
    "peak": 103,
-   "avg": 38.8,
-   "shows": 26
-  },
-  {
-   "name": "buckeyebreaks",
-   "category": "Sports Cards",
-   "peak": 102,
-   "avg": 33.4,
-   "shows": 31
+   "avg": 39.0,
+   "shows": 25
   },
   {
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 101,
-   "avg": 34.8,
-   "shows": 29
+   "avg": 33.6,
+   "shows": 28
+  },
+  {
+   "name": "buckeyebreaks",
+   "category": "Sports Cards",
+   "peak": 100,
+   "avg": 31.1,
+   "shows": 30
   },
   {
    "name": "comiccryptllc",
    "category": "Comics",
    "peak": 95,
-   "avg": 37.9,
-   "shows": 31
+   "avg": 36.8,
+   "shows": 30
   },
   {
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 80,
-   "avg": 26.8,
-   "shows": 31
+   "avg": 27.1,
+   "shows": 30
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6076
+   "viewers": 5696
   },
   {
    "name": "Sports Cards",
-   "viewers": 4118
+   "viewers": 3908
   },
   {
    "name": "Pokemon",
-   "viewers": 3757
-  },
-  {
-   "name": "Comics",
-   "viewers": 1176
+   "viewers": 3612
   },
   {
    "name": "Sneakers",
-   "viewers": 1135
+   "viewers": 1113
+  },
+  {
+   "name": "Comics",
+   "viewers": 1103
   },
   {
    "name": "Pop Culture",
-   "viewers": 1074
+   "viewers": 1060
   },
   {
    "name": "Coins",
-   "viewers": 1010
+   "viewers": 974
   }
  ],
  "best_slots": [
@@ -1706,9 +1706,9 @@
  "busiest_hour": {
   "label": "9pm",
   "h": 21,
-  "n": 5,
-  "shows": 15.0,
-  "viewers": 798.0,
-  "vps": 53.2
+  "n": 4,
+  "shows": 14.8,
+  "viewers": 777.5,
+  "vps": 52.5
  }
 }
