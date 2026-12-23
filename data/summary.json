@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T13:39:13+00:00",
+ "generated": "2026-12-23T19:55:45+00:00",
  "tz": "America/New_York",
- "samples": 68,
- "days_covered": 27.7,
+ "samples": 69,
+ "days_covered": 27.9,
  "grid": [
   {
    "d": 0,
@@ -503,10 +503,10 @@
   {
    "d": 2,
    "h": 14,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 4.0,
+   "viewers": 57.0,
+   "vps": 14.2
   },
   {
    "d": 2,
@@ -1450,10 +1450,10 @@
   },
   {
    "h": 14,
-   "n": 2,
-   "shows": 6.0,
-   "viewers": 169.0,
-   "vps": 28.2
+   "n": 3,
+   "shows": 5.3,
+   "viewers": 131.7,
+   "vps": 24.8
   },
   {
    "h": 15,
@@ -1524,15 +1524,15 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 41.3,
-   "shows": 29
+   "avg": 40.4,
+   "shows": 30
   },
   {
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 236,
-   "avg": 50.4,
-   "shows": 22
+   "avg": 48.8,
+   "shows": 23
   },
   {
    "name": "slabsanddabs",
@@ -1601,8 +1601,8 @@
    "name": "coinsbykyle",
    "category": "Coins",
    "peak": 103,
-   "avg": 39.8,
-   "shows": 25
+   "avg": 38.9,
+   "shows": 26
   },
   {
    "name": "thehobbyhouse",
@@ -1629,11 +1629,11 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6001
+   "viewers": 6016
   },
   {
    "name": "Sports Cards",
-   "viewers": 4015
+   "viewers": 4041
   },
   {
    "name": "Pokemon",
@@ -1649,7 +1649,7 @@
   },
   {
    "name": "Coins",
-   "viewers": 995
+   "viewers": 1011
   },
   {
    "name": "Sneakers",
