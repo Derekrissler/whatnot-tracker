@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T06:05:52+00:00",
+ "generated": "2026-12-24T13:44:34+00:00",
  "tz": "America/New_York",
- "samples": 69,
- "days_covered": 27.7,
+ "samples": 70,
+ "days_covered": 28.0,
  "grid": [
   {
    "d": 0,
@@ -647,10 +647,10 @@
   {
    "d": 3,
    "h": 8,
-   "n": 1,
-   "shows": 1.0,
-   "viewers": 10.0,
-   "vps": 10.0
+   "n": 2,
+   "shows": 1.5,
+   "viewers": 13.0,
+   "vps": 8.7
   },
   {
    "d": 3,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 5,
+   "n": 6,
    "shows": 2.0,
-   "viewers": 30.8,
-   "vps": 15.4
+   "viewers": 28.3,
+   "vps": 14.2
   },
   {
    "h": 9,
@@ -1573,8 +1573,8 @@
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 38.0,
-   "shows": 26
+   "avg": 36.9,
+   "shows": 27
   },
   {
    "name": "thecardcave",
@@ -1622,14 +1622,14 @@
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 92,
-   "avg": 31.6,
-   "shows": 27
+   "avg": 30.7,
+   "shows": 28
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6127
+   "viewers": 6135
   },
   {
    "name": "Sports Cards",
@@ -1649,7 +1649,7 @@
   },
   {
    "name": "Pop Culture",
-   "viewers": 988
+   "viewers": 996
   },
   {
    "name": "Coins",

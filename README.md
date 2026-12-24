@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (846 viewers platform-wide) |
 | Most competition | **10pm** (15.0 shows live at once) |
-| Samples collected | **69** over 27.7 days |
+| Samples collected | **70** over 28.0 days |
 
 ## When to stream
 
@@ -46,7 +46,7 @@ Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓
  5am  ██                     4.0
  6am  █                      0
  7am  ██                     5.7
- 8am  ██████                 15.4
+ 8am  █████                  14.2
  9am  ████                   11.3
 10am  █████                  14.0
 11am  █████████              22.5
@@ -75,27 +75,27 @@ Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓
 | 5 | `charizardcorner` | Pokemon | 172 | 38.9 | `██████████` |
 | 6 | `cardvaultbreaks` | Trading Cards | 172 | 45.6 | `██████████` |
 | 7 | `gradedgoods` | Pokemon | 157 | 46.3 | `█████████` |
-| 8 | `funkofinds` | Pop Culture | 132 | 38.0 | `███████` |
+| 8 | `funkofinds` | Pop Culture | 132 | 36.9 | `███████` |
 | 9 | `thecardcave` | Trading Cards | 112 | 44.1 | `██████` |
 | 10 | `vintagevault614` | Sports Cards | 110 | 28.6 | `██████` |
 | 11 | `sneakerstacks` | Sneakers | 105 | 31.7 | `██████` |
 | 12 | `coinsbykyle` | Coins | 103 | 36.6 | `██████` |
 | 13 | `buckeyebreaks` | Sports Cards | 100 | 33.0 | `██████` |
 | 14 | `comiccryptllc` | Comics | 95 | 36.1 | `█████` |
-| 15 | `thehobbyhouse` | Trading Cards | 92 | 31.6 | `█████` |
+| 15 | `thehobbyhouse` | Trading Cards | 92 | 30.7 | `█████` |
 
 ## Where the audience is
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,127 | `██████████████████` |
+| Trading Cards | 6,135 | `██████████████████` |
 | Sports Cards | 3,955 | `████████████` |
 | Pokemon | 3,573 | `██████████` |
 | Comics | 1,155 | `███` |
 | Sneakers | 1,015 | `███` |
-| Pop Culture | 988 | `███` |
+| Pop Culture | 996 | `███` |
 | Coins | 952 | `███` |
 
 ---
 
-<sub>Updated 2026-12-24 06:05 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-24 13:44 UTC · times shown in America/New_York · demo data</sub>
