@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T13:44:34+00:00",
+ "generated": "2026-12-24T19:57:08+00:00",
  "tz": "America/New_York",
  "samples": 70,
- "days_covered": 28.0,
+ "days_covered": 27.9,
  "grid": [
   {
    "d": 0,
@@ -647,10 +647,10 @@
   {
    "d": 3,
    "h": 8,
-   "n": 2,
-   "shows": 1.5,
-   "viewers": 13.0,
-   "vps": 8.7
+   "n": 1,
+   "shows": 2.0,
+   "viewers": 16.0,
+   "vps": 8.0
   },
   {
    "d": 3,
@@ -695,10 +695,10 @@
   {
    "d": 3,
    "h": 14,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 5.0,
+   "viewers": 88.0,
+   "vps": 17.6
   },
   {
    "d": 3,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 6,
-   "shows": 2.0,
-   "viewers": 28.3,
-   "vps": 14.2
+   "n": 5,
+   "shows": 2.2,
+   "viewers": 32.0,
+   "vps": 14.5
   },
   {
    "h": 9,
@@ -1450,10 +1450,10 @@
   },
   {
    "h": 14,
-   "n": 3,
-   "shows": 5.3,
-   "viewers": 131.7,
-   "vps": 24.8
+   "n": 4,
+   "shows": 5.2,
+   "viewers": 120.8,
+   "vps": 23.2
   },
   {
    "h": 15,
@@ -1524,8 +1524,8 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 40.6,
-   "shows": 30
+   "avg": 39.5,
+   "shows": 31
   },
   {
    "name": "ripcityrips",
@@ -1545,15 +1545,15 @@
    "name": "pokeprospector",
    "category": "Pokemon",
    "peak": 185,
-   "avg": 41.1,
-   "shows": 27
+   "avg": 39.8,
+   "shows": 28
   },
   {
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 38.9,
-   "shows": 30
+   "avg": 38.7,
+   "shows": 31
   },
   {
    "name": "cardvaultbreaks",
@@ -1566,15 +1566,15 @@
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 46.3,
-   "shows": 28
+   "avg": 47.6,
+   "shows": 27
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 36.9,
-   "shows": 27
+   "avg": 36.1,
+   "shows": 28
   },
   {
    "name": "thecardcave",
@@ -1595,7 +1595,7 @@
    "category": "Sneakers",
    "peak": 105,
    "avg": 31.7,
-   "shows": 32
+   "shows": 33
   },
   {
    "name": "coinsbykyle",
@@ -1633,11 +1633,11 @@
   },
   {
    "name": "Sports Cards",
-   "viewers": 3955
+   "viewers": 3959
   },
   {
    "name": "Pokemon",
-   "viewers": 3573
+   "viewers": 3600
   },
   {
    "name": "Comics",
@@ -1645,11 +1645,11 @@
   },
   {
    "name": "Sneakers",
-   "viewers": 1015
+   "viewers": 1047
   },
   {
    "name": "Pop Culture",
-   "viewers": 996
+   "viewers": 1011
   },
   {
    "name": "Coins",

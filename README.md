@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (846 viewers platform-wide) |
 | Most competition | **10pm** (15.0 shows live at once) |
-| Samples collected | **70** over 28.0 days |
+| Samples collected | **70** over 27.9 days |
 
 ## When to stream
 
@@ -19,7 +19,7 @@ Viewers per competing show, by day and hour. Denser blocks are better slots — 
 Mon    ··                ··      ▒▒            ██  ▒▒
 Tue    ░░  ··                ░░··      ░░      ▓▓██  
 Wed  ▒▒              ░░      ░░  ··    ▒▒  ▒▒  ██    
-Thu    ░░··          ··      ░░      ░░▒▒    ▓▓      
+Thu    ░░··          ··      ░░  ░░  ░░▒▒    ▓▓      
 Fri    ··  ··          ··  ░░  ▒▒░░░░      ▓▓▒▒▓▓    
 Sat      ··  ····  ··  ··      ░░  ▒▒▒▒░░    ▓▓  ▓▓▒▒
 Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓  
@@ -46,13 +46,13 @@ Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓
  5am  ██                     4.0
  6am  █                      0
  7am  ██                     5.7
- 8am  █████                  14.2
+ 8am  ██████                 14.5
  9am  ████                   11.3
 10am  █████                  14.0
 11am  █████████              22.5
 12pm  █████████              22.6
  1pm  ███████████            28.5
- 2pm  ██████████             24.8
+ 2pm  █████████              23.2
  3pm  ███████████            28.7
  4pm  ████████████           30.3
  5pm  ███████████            29.1
@@ -68,14 +68,14 @@ Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓
 
 | # | Streamer | Category | Peak | Avg | |
 |--:|---|---|--:|--:|---|
-| 1 | `pristinepulls` | Sports Cards | 286 | 40.6 | `████████████████` |
+| 1 | `pristinepulls` | Sports Cards | 286 | 39.5 | `████████████████` |
 | 2 | `ripcityrips` | Trading Cards | 236 | 46.6 | `█████████████` |
 | 3 | `slabsanddabs` | Trading Cards | 231 | 47.1 | `█████████████` |
-| 4 | `pokeprospector` | Pokemon | 185 | 41.1 | `██████████` |
-| 5 | `charizardcorner` | Pokemon | 172 | 38.9 | `██████████` |
+| 4 | `pokeprospector` | Pokemon | 185 | 39.8 | `██████████` |
+| 5 | `charizardcorner` | Pokemon | 172 | 38.7 | `██████████` |
 | 6 | `cardvaultbreaks` | Trading Cards | 172 | 45.6 | `██████████` |
-| 7 | `gradedgoods` | Pokemon | 157 | 46.3 | `█████████` |
-| 8 | `funkofinds` | Pop Culture | 132 | 36.9 | `███████` |
+| 7 | `gradedgoods` | Pokemon | 157 | 47.6 | `█████████` |
+| 8 | `funkofinds` | Pop Culture | 132 | 36.1 | `███████` |
 | 9 | `thecardcave` | Trading Cards | 112 | 44.1 | `██████` |
 | 10 | `vintagevault614` | Sports Cards | 110 | 28.6 | `██████` |
 | 11 | `sneakerstacks` | Sneakers | 105 | 31.7 | `██████` |
@@ -89,13 +89,13 @@ Sun                ··░░  ░░  ░░      ░░      ▓▓  ▓▓
 | Category | Viewer-samples | |
 |---|--:|---|
 | Trading Cards | 6,135 | `██████████████████` |
-| Sports Cards | 3,955 | `████████████` |
-| Pokemon | 3,573 | `██████████` |
+| Sports Cards | 3,959 | `████████████` |
+| Pokemon | 3,600 | `███████████` |
 | Comics | 1,155 | `███` |
-| Sneakers | 1,015 | `███` |
-| Pop Culture | 996 | `███` |
+| Sneakers | 1,047 | `███` |
+| Pop Culture | 1,011 | `███` |
 | Coins | 952 | `███` |
 
 ---
 
-<sub>Updated 2026-12-24 13:44 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-24 19:57 UTC · times shown in America/New_York · demo data</sub>
