@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T19:47:43+00:00",
+ "generated": "2026-12-25T23:56:35+00:00",
  "tz": "America/New_York",
- "samples": 71,
- "days_covered": 27.7,
+ "samples": 72,
+ "days_covered": 27.9,
  "grid": [
   {
    "d": 0,
@@ -919,10 +919,10 @@
   {
    "d": 4,
    "h": 18,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 10.0,
+   "viewers": 340.0,
+   "vps": 34.0
   },
   {
    "d": 4,
@@ -1478,10 +1478,10 @@
   },
   {
    "h": 18,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 10.0,
+   "viewers": 340.0,
+   "vps": 34.0
   },
   {
    "h": 19,
@@ -1552,8 +1552,8 @@
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 43.7,
-   "shows": 29
+   "avg": 44.1,
+   "shows": 30
   },
   {
    "name": "cardvaultbreaks",
@@ -1566,36 +1566,36 @@
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 45.3,
-   "shows": 29
+   "avg": 44.7,
+   "shows": 30
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 35.6,
-   "shows": 29
+   "avg": 34.7,
+   "shows": 30
   },
   {
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 122,
-   "avg": 32.3,
-   "shows": 30
+   "avg": 31.6,
+   "shows": 31
   },
   {
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 45.7,
-   "shows": 25
+   "avg": 45.3,
+   "shows": 26
   },
   {
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 105,
-   "avg": 32.0,
-   "shows": 34
+   "avg": 31.6,
+   "shows": 35
   },
   {
    "name": "coinsbykyle",
@@ -1608,48 +1608,48 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 100,
-   "avg": 32.5,
-   "shows": 31
+   "avg": 32.8,
+   "shows": 32
   },
   {
    "name": "comiccryptllc",
    "category": "Comics",
    "peak": 95,
-   "avg": 33.2,
-   "shows": 34
+   "avg": 32.7,
+   "shows": 35
   },
   {
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 92,
-   "avg": 31.7,
-   "shows": 28
+   "avg": 32.8,
+   "shows": 29
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6306
+   "viewers": 6406
   },
   {
    "name": "Sports Cards",
-   "viewers": 4120
+   "viewers": 4231
   },
   {
    "name": "Pokemon",
-   "viewers": 3720
+   "viewers": 3804
   },
   {
    "name": "Comics",
-   "viewers": 1128
+   "viewers": 1144
   },
   {
    "name": "Sneakers",
-   "viewers": 1087
+   "viewers": 1107
   },
   {
    "name": "Pop Culture",
-   "viewers": 1031
+   "viewers": 1040
   },
   {
    "name": "Coins",
