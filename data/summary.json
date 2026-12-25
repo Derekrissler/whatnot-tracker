@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T13:38:04+00:00",
+ "generated": "2026-12-25T19:47:43+00:00",
  "tz": "America/New_York",
  "samples": 71,
- "days_covered": 27.8,
+ "days_covered": 27.7,
  "grid": [
   {
    "d": 0,
@@ -888,9 +888,9 @@
    "d": 4,
    "h": 14,
    "n": 1,
-   "shows": 6.0,
-   "viewers": 115.0,
-   "vps": 19.2
+   "shows": 5.0,
+   "viewers": 90.0,
+   "vps": 18.0
   },
   {
    "d": 4,
@@ -1451,9 +1451,9 @@
   {
    "h": 14,
    "n": 4,
-   "shows": 5.2,
-   "viewers": 120.8,
-   "vps": 23.2
+   "shows": 5.0,
+   "viewers": 114.5,
+   "vps": 22.9
   },
   {
    "h": 15,
@@ -1524,8 +1524,8 @@
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 286,
-   "avg": 39.2,
-   "shows": 31
+   "avg": 38.5,
+   "shows": 32
   },
   {
    "name": "ripcityrips",
@@ -1549,25 +1549,25 @@
    "shows": 30
   },
   {
-   "name": "cardvaultbreaks",
-   "category": "Trading Cards",
-   "peak": 172,
-   "avg": 47.1,
-   "shows": 33
-  },
-  {
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 42.9,
-   "shows": 30
+   "avg": 43.7,
+   "shows": 29
+  },
+  {
+   "name": "cardvaultbreaks",
+   "category": "Trading Cards",
+   "peak": 172,
+   "avg": 48.0,
+   "shows": 32
   },
   {
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 46.5,
-   "shows": 28
+   "avg": 45.3,
+   "shows": 29
   },
   {
    "name": "funkofinds",
@@ -1580,15 +1580,15 @@
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 122,
-   "avg": 32.1,
+   "avg": 32.3,
    "shows": 30
   },
   {
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 45.0,
-   "shows": 26
+   "avg": 45.7,
+   "shows": 25
   },
   {
    "name": "sneakerstacks",
@@ -1608,40 +1608,40 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 100,
-   "avg": 32.3,
-   "shows": 30
+   "avg": 32.5,
+   "shows": 31
   },
   {
    "name": "comiccryptllc",
    "category": "Comics",
    "peak": 95,
-   "avg": 33.9,
-   "shows": 33
+   "avg": 33.2,
+   "shows": 34
   },
   {
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 92,
-   "avg": 31.6,
-   "shows": 29
+   "avg": 31.7,
+   "shows": 28
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6382
+   "viewers": 6306
   },
   {
    "name": "Sports Cards",
-   "viewers": 4068
+   "viewers": 4120
   },
   {
    "name": "Pokemon",
-   "viewers": 3730
+   "viewers": 3720
   },
   {
    "name": "Comics",
-   "viewers": 1119
+   "viewers": 1128
   },
   {
    "name": "Sneakers",
