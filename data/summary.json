@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T05:37:12+00:00",
+ "generated": "2026-12-27T13:06:05+00:00",
  "tz": "America/New_York",
- "samples": 73,
- "days_covered": 27.7,
+ "samples": 74,
+ "days_covered": 28.0,
  "grid": [
   {
    "d": 0,
@@ -1223,10 +1223,10 @@
   {
    "d": 6,
    "h": 8,
-   "n": 2,
-   "shows": 2.5,
-   "viewers": 42.5,
-   "vps": 17.0
+   "n": 3,
+   "shows": 2.3,
+   "viewers": 40.7,
+   "vps": 17.7
   },
   {
    "d": 6,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 6,
-   "shows": 2.2,
-   "viewers": 29.3,
-   "vps": 13.3
+   "n": 7,
+   "shows": 2.1,
+   "viewers": 30.4,
+   "vps": 14.5
   },
   {
    "h": 9,
@@ -1524,8 +1524,8 @@
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 236,
-   "avg": 45.8,
-   "shows": 26
+   "avg": 44.2,
+   "shows": 27
   },
   {
    "name": "slabsanddabs",
@@ -1629,11 +1629,11 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6217
+   "viewers": 6219
   },
   {
    "name": "Sports Cards",
-   "viewers": 4144
+   "viewers": 4179
   },
   {
    "name": "Pokemon",

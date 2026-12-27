@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (926 viewers platform-wide) |
 | Most competition | **9pm** (15.7 shows live at once) |
-| Samples collected | **73** over 27.7 days |
+| Samples collected | **74** over 28.0 days |
 
 ## When to stream
 
@@ -46,7 +46,7 @@ Sun  ░░            ··░░  ░░  ░░      ░░      ▓▓  ▓�
  5am  █                      4.0
  6am  █                      0
  7am  ███                    8.7
- 8am  █████                  13.3
+ 8am  █████                  14.5
  9am  ████                   11.3
 10am  █████                  14.0
 11am  ████████               22.5
@@ -68,7 +68,7 @@ Sun  ░░            ··░░  ░░  ░░      ░░      ▓▓  ▓�
 
 | # | Streamer | Category | Peak | Avg | |
 |--:|---|---|--:|--:|---|
-| 1 | `ripcityrips` | Trading Cards | 236 | 45.8 | `████████████████` |
+| 1 | `ripcityrips` | Trading Cards | 236 | 44.2 | `████████████████` |
 | 2 | `slabsanddabs` | Trading Cards | 231 | 44.8 | `████████████████` |
 | 3 | `pokeprospector` | Pokemon | 185 | 37.7 | `█████████████` |
 | 4 | `cardvaultbreaks` | Trading Cards | 172 | 52.0 | `████████████` |
@@ -88,8 +88,8 @@ Sun  ░░            ··░░  ░░  ░░      ░░      ▓▓  ▓�
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,217 | `██████████████████` |
-| Sports Cards | 4,144 | `████████████` |
+| Trading Cards | 6,219 | `██████████████████` |
+| Sports Cards | 4,179 | `████████████` |
 | Pokemon | 3,555 | `██████████` |
 | Sneakers | 1,188 | `███` |
 | Comics | 1,177 | `███` |
@@ -98,4 +98,4 @@ Sun  ░░            ··░░  ░░  ░░      ░░      ▓▓  ▓�
 
 ---
 
-<sub>Updated 2026-12-27 05:37 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-27 13:06 UTC · times shown in America/New_York · demo data</sub>
