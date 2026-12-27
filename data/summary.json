@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T13:06:05+00:00",
+ "generated": "2026-12-27T18:50:44+00:00",
  "tz": "America/New_York",
  "samples": 74,
- "days_covered": 28.0,
+ "days_covered": 27.9,
  "grid": [
   {
    "d": 0,
@@ -1223,10 +1223,10 @@
   {
    "d": 6,
    "h": 8,
-   "n": 3,
-   "shows": 2.3,
-   "viewers": 40.7,
-   "vps": 17.7
+   "n": 2,
+   "shows": 2.5,
+   "viewers": 51.0,
+   "vps": 20.4
   },
   {
    "d": 6,
@@ -1263,10 +1263,10 @@
   {
    "d": 6,
    "h": 13,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 5.0,
+   "viewers": 50.0,
+   "vps": 10.0
   },
   {
    "d": 6,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 7,
-   "shows": 2.1,
-   "viewers": 30.4,
-   "vps": 14.5
+   "n": 6,
+   "shows": 2.2,
+   "viewers": 32.2,
+   "vps": 14.6
   },
   {
    "h": 9,
@@ -1443,10 +1443,10 @@
   },
   {
    "h": 13,
-   "n": 4,
-   "shows": 5.5,
-   "viewers": 155.0,
-   "vps": 28.2
+   "n": 5,
+   "shows": 5.4,
+   "viewers": 134.0,
+   "vps": 24.8
   },
   {
    "h": 14,
@@ -1524,8 +1524,8 @@
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 236,
-   "avg": 44.2,
-   "shows": 27
+   "avg": 43.0,
+   "shows": 28
   },
   {
    "name": "slabsanddabs",
@@ -1573,14 +1573,14 @@
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 122,
-   "avg": 32.7,
+   "avg": 32.8,
    "shows": 34
   },
   {
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 43.4,
+   "avg": 43.2,
    "shows": 25
   },
   {
@@ -1594,8 +1594,8 @@
    "name": "sneakerstacks",
    "category": "Sneakers",
    "peak": 105,
-   "avg": 33.0,
-   "shows": 36
+   "avg": 32.4,
+   "shows": 37
   },
   {
    "name": "coinsbykyle",
@@ -1608,8 +1608,8 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 96,
-   "avg": 33.5,
-   "shows": 32
+   "avg": 32.8,
+   "shows": 33
   },
   {
    "name": "comiccryptllc",
@@ -1629,11 +1629,11 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6219
+   "viewers": 6224
   },
   {
    "name": "Sports Cards",
-   "viewers": 4179
+   "viewers": 4195
   },
   {
    "name": "Pokemon",
@@ -1641,7 +1641,7 @@
   },
   {
    "name": "Sneakers",
-   "viewers": 1188
+   "viewers": 1197
   },
   {
    "name": "Comics",
