@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T16:38:07+00:00",
+ "generated": "2026-12-29T01:48:36+00:00",
  "tz": "America/New_York",
- "samples": 74,
- "days_covered": 27.4,
+ "samples": 75,
+ "days_covered": 27.8,
  "grid": [
   {
    "d": 0,
@@ -167,10 +167,10 @@
   {
    "d": 0,
    "h": 20,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 16.0,
+   "viewers": 1042.0,
+   "vps": 65.1
   },
   {
    "d": 0,
@@ -1492,10 +1492,10 @@
   },
   {
    "h": 20,
-   "n": 5,
-   "shows": 14.6,
-   "viewers": 703.4,
-   "vps": 48.2
+   "n": 6,
+   "shows": 14.8,
+   "viewers": 759.8,
+   "vps": 51.3
   },
   {
    "h": 21,
@@ -1521,139 +1521,139 @@
  ],
  "top_streamers": [
   {
+   "name": "sneakerstacks",
+   "category": "Sneakers",
+   "peak": 382,
+   "avg": 41.5,
+   "shows": 39
+  },
+  {
    "name": "ripcityrips",
    "category": "Trading Cards",
    "peak": 236,
-   "avg": 43.8,
-   "shows": 26
+   "avg": 45.0,
+   "shows": 27
   },
   {
    "name": "slabsanddabs",
    "category": "Trading Cards",
    "peak": 231,
-   "avg": 45.3,
-   "shows": 31
+   "avg": 46.0,
+   "shows": 32
   },
   {
    "name": "pokeprospector",
    "category": "Pokemon",
    "peak": 185,
-   "avg": 38.7,
-   "shows": 28
+   "avg": 38.3,
+   "shows": 29
   },
   {
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 45.1,
-   "shows": 30
+   "avg": 43.9,
+   "shows": 31
   },
   {
    "name": "cardvaultbreaks",
    "category": "Trading Cards",
    "peak": 172,
-   "avg": 49.4,
-   "shows": 30
+   "avg": 48.5,
+   "shows": 31
   },
   {
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 43.5,
-   "shows": 29
+   "avg": 45.0,
+   "shows": 30
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 33.1,
-   "shows": 28
+   "avg": 32.4,
+   "shows": 29
   },
   {
    "name": "vintagevault614",
    "category": "Sports Cards",
    "peak": 122,
-   "avg": 36.5,
-   "shows": 33
+   "avg": 36.6,
+   "shows": 34
   },
   {
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 43.6,
-   "shows": 25
+   "avg": 44.0,
+   "shows": 26
   },
   {
    "name": "pristinepulls",
    "category": "Sports Cards",
    "peak": 110,
-   "avg": 30.8,
-   "shows": 34
-  },
-  {
-   "name": "sneakerstacks",
-   "category": "Sneakers",
-   "peak": 105,
-   "avg": 32.5,
-   "shows": 38
+   "avg": 30.9,
+   "shows": 35
   },
   {
    "name": "coinsbykyle",
    "category": "Coins",
    "peak": 103,
-   "avg": 37.6,
-   "shows": 23
+   "avg": 37.5,
+   "shows": 24
   },
   {
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 96,
-   "avg": 33.6,
-   "shows": 32
+   "avg": 33.3,
+   "shows": 33
   },
   {
    "name": "comiccryptllc",
    "category": "Comics",
    "peak": 95,
-   "avg": 35.7,
-   "shows": 35
+   "avg": 37.0,
+   "shows": 36
   },
   {
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 92,
-   "avg": 31.1,
-   "shows": 30
+   "avg": 30.5,
+   "shows": 31
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6048
+   "viewers": 6282
   },
   {
    "name": "Sports Cards",
-   "viewers": 4327
+   "viewers": 4501
   },
   {
    "name": "Pokemon",
-   "viewers": 3697
-  },
-  {
-   "name": "Comics",
-   "viewers": 1250
+   "viewers": 3820
   },
   {
    "name": "Sneakers",
-   "viewers": 1235
+   "viewers": 1617
+  },
+  {
+   "name": "Comics",
+   "viewers": 1331
   },
   {
    "name": "Pop Culture",
-   "viewers": 926
+   "viewers": 939
   },
   {
    "name": "Coins",
-   "viewers": 865
+   "viewers": 900
   }
  ],
  "best_slots": [
