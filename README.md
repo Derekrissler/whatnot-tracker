@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (926 viewers platform-wide) |
 | Most competition | **9pm** (15.7 shows live at once) |
-| Samples collected | **77** over 27.0 days |
+| Samples collected | **78** over 27.3 days |
 
 ## When to stream
 
@@ -18,7 +18,7 @@ Viewers per competing show, by day and hour. Denser blocks are better slots — 
      12a   3a    6a    9a    12p   3p    6p    9p
 Mon    ··                ····    ▒▒          ████  ▒▒
 Tue        ··                ░░··      ░░▒▒    ▓▓██  
-Wed  ▒▒··            ░░      ░░  ··    ▒▒  ▒▒  ██    
+Wed  ▒▒··            ░░░░    ░░  ··    ▒▒  ▒▒  ██    
 Thu    ░░··          ··      ░░  ░░  ░░    ▓▓▓▓      
 Fri  ▒▒··  ··        ····  ░░  ▒▒░░░░    ▒▒▓▓▒▒      
 Sat  ▓▓  ··  ····  ··  ··      ░░  ▒▒  ░░▓▓  ▓▓  ▓▓▒▒
@@ -47,7 +47,7 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
  6am  █                      0
  7am  ███                    8.7
  8am  █████                  14.6
- 9am  ████                   11.3
+ 9am  █████                  13.0
 10am  ██████                 15.8
 11am  ██████                 16.6
 12pm  ████████               22.1
@@ -73,11 +73,11 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 | 3 | `slabsanddabs` | Trading Cards | 231 | 47.4 | `██████████` |
 | 4 | `pokeprospector` | Pokemon | 185 | 38.0 | `████████` |
 | 5 | `charizardcorner` | Pokemon | 172 | 43.7 | `███████` |
-| 6 | `cardvaultbreaks` | Trading Cards | 172 | 46.2 | `███████` |
-| 7 | `gradedgoods` | Pokemon | 157 | 45.0 | `███████` |
+| 6 | `cardvaultbreaks` | Trading Cards | 172 | 45.9 | `███████` |
+| 7 | `gradedgoods` | Pokemon | 157 | 43.8 | `███████` |
 | 8 | `funkofinds` | Pop Culture | 132 | 31.9 | `██████` |
 | 9 | `vintagevault614` | Sports Cards | 122 | 36.9 | `█████` |
-| 10 | `thecardcave` | Trading Cards | 112 | 44.2 | `█████` |
+| 10 | `thecardcave` | Trading Cards | 112 | 42.7 | `█████` |
 | 11 | `pristinepulls` | Sports Cards | 110 | 31.3 | `█████` |
 | 12 | `coinsbykyle` | Coins | 103 | 35.6 | `████` |
 | 13 | `buckeyebreaks` | Sports Cards | 96 | 33.7 | `████` |
@@ -88,9 +88,9 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,325 | `██████████████████` |
+| Trading Cards | 6,366 | `██████████████████` |
 | Sports Cards | 4,638 | `█████████████` |
-| Pokemon | 3,886 | `███████████` |
+| Pokemon | 3,894 | `███████████` |
 | Sneakers | 1,617 | `█████` |
 | Comics | 1,366 | `████` |
 | Coins | 926 | `███` |
@@ -98,4 +98,4 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 ---
 
-<sub>Updated 2026-12-30 06:10 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-30 14:12 UTC · times shown in America/New_York · demo data</sub>
