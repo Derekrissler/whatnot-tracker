@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T12:14:21+00:00",
+ "generated": "2026-12-31T19:49:56+00:00",
  "tz": "America/New_York",
- "samples": 80,
- "days_covered": 27.2,
+ "samples": 81,
+ "days_covered": 27.5,
  "grid": [
   {
    "d": 0,
@@ -695,10 +695,10 @@
   {
    "d": 3,
    "h": 14,
-   "n": 1,
-   "shows": 5.0,
-   "viewers": 88.0,
-   "vps": 17.6
+   "n": 2,
+   "shows": 4.5,
+   "viewers": 102.5,
+   "vps": 22.8
   },
   {
    "d": 3,
@@ -1450,10 +1450,10 @@
   },
   {
    "h": 14,
-   "n": 4,
-   "shows": 5.0,
-   "viewers": 114.5,
-   "vps": 22.9
+   "n": 5,
+   "shows": 4.8,
+   "viewers": 115.0,
+   "vps": 24.0
   },
   {
    "h": 15,
@@ -1566,15 +1566,15 @@
    "name": "gradedgoods",
    "category": "Pokemon",
    "peak": 157,
-   "avg": 44.0,
-   "shows": 33
+   "avg": 43.2,
+   "shows": 34
   },
   {
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 31.8,
-   "shows": 29
+   "avg": 32.1,
+   "shows": 30
   },
   {
    "name": "vintagevault614",
@@ -1608,15 +1608,15 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 96,
-   "avg": 35.2,
-   "shows": 36
+   "avg": 35.0,
+   "shows": 37
   },
   {
    "name": "comiccryptllc",
    "category": "Comics",
    "peak": 95,
-   "avg": 35.9,
-   "shows": 40
+   "avg": 35.8,
+   "shows": 41
   },
   {
    "name": "thehobbyhouse",
@@ -1633,11 +1633,11 @@
   },
   {
    "name": "Sports Cards",
-   "viewers": 4969
+   "viewers": 4996
   },
   {
    "name": "Pokemon",
-   "viewers": 4123
+   "viewers": 4140
   },
   {
    "name": "Sneakers",
@@ -1645,7 +1645,7 @@
   },
   {
    "name": "Comics",
-   "viewers": 1434
+   "viewers": 1466
   },
   {
    "name": "Coins",
@@ -1653,7 +1653,7 @@
   },
   {
    "name": "Pop Culture",
-   "viewers": 923
+   "viewers": 964
   }
  ],
  "best_slots": [

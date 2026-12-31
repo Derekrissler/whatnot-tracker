@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (880 viewers platform-wide) |
 | Most competition | **9pm** (15.8 shows live at once) |
-| Samples collected | **80** over 27.2 days |
+| Samples collected | **81** over 27.5 days |
 
 ## When to stream
 
@@ -52,7 +52,7 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 11am  ███████                16.6
 12pm  █████████              22.1
  1pm  ██████████             24.8
- 2pm  █████████              22.9
+ 2pm  █████████              24.0
  3pm  ███████████            28.7
  4pm  ███████████            27.0
  5pm  ███████████            29.0
@@ -74,14 +74,14 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 | 4 | `pokeprospector` | Pokemon | 185 | 39.2 | `████████` |
 | 5 | `charizardcorner` | Pokemon | 172 | 42.8 | `███████` |
 | 6 | `cardvaultbreaks` | Trading Cards | 172 | 45.2 | `███████` |
-| 7 | `gradedgoods` | Pokemon | 157 | 44.0 | `███████` |
-| 8 | `funkofinds` | Pop Culture | 132 | 31.8 | `██████` |
+| 7 | `gradedgoods` | Pokemon | 157 | 43.2 | `███████` |
+| 8 | `funkofinds` | Pop Culture | 132 | 32.1 | `██████` |
 | 9 | `vintagevault614` | Sports Cards | 122 | 36.4 | `█████` |
 | 10 | `thecardcave` | Trading Cards | 112 | 42.4 | `█████` |
 | 11 | `pristinepulls` | Sports Cards | 110 | 32.4 | `█████` |
 | 12 | `coinsbykyle` | Coins | 103 | 37.5 | `████` |
-| 13 | `buckeyebreaks` | Sports Cards | 96 | 35.2 | `████` |
-| 14 | `comiccryptllc` | Comics | 95 | 35.9 | `████` |
+| 13 | `buckeyebreaks` | Sports Cards | 96 | 35.0 | `████` |
+| 14 | `comiccryptllc` | Comics | 95 | 35.8 | `████` |
 | 15 | `thehobbyhouse` | Trading Cards | 92 | 30.8 | `████` |
 
 ## Where the audience is
@@ -89,13 +89,13 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 | Category | Viewer-samples | |
 |---|--:|---|
 | Trading Cards | 6,868 | `██████████████████` |
-| Sports Cards | 4,969 | `█████████████` |
-| Pokemon | 4,123 | `███████████` |
+| Sports Cards | 4,996 | `█████████████` |
+| Pokemon | 4,140 | `███████████` |
 | Sneakers | 1,672 | `████` |
-| Comics | 1,434 | `████` |
+| Comics | 1,466 | `████` |
 | Coins | 1,013 | `███` |
-| Pop Culture | 923 | `██` |
+| Pop Culture | 964 | `███` |
 
 ---
 
-<sub>Updated 2026-12-31 12:14 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-31 19:49 UTC · times shown in America/New_York · demo data</sub>
