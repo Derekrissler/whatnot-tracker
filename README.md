@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (880 viewers platform-wide) |
 | Most competition | **9pm** (15.8 shows live at once) |
-| Samples collected | **80** over 27.8 days |
+| Samples collected | **80** over 27.2 days |
 
 ## When to stream
 
@@ -19,7 +19,7 @@ Viewers per competing show, by day and hour. Denser blocks are better slots — 
 Mon    ··                ····    ▒▒          ████  ▒▒
 Tue        ··                ░░··      ░░▒▒    ▓▓██  
 Wed  ▒▒··            ░░░░    ░░  ··    ▒▒▓▓▒▒  ▓▓    
-Thu    ░░··          ··      ░░  ░░  ░░    ▓▓▓▓      
+Thu    ░░··        ····      ░░  ░░  ░░    ▓▓▓▓      
 Fri  ▒▒··  ··        ····  ░░  ▒▒░░░░    ▒▒▓▓▒▒      
 Sat  ▓▓  ··  ····  ··  ··      ░░  ▒▒  ░░▓▓  ▓▓  ▓▓▒▒
 Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓  ▓▓  
@@ -40,12 +40,12 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 ```
 12am  ██████████████         36.3
  1am  █████                  12.3
- 2am  ███                    6.7
+ 2am  ███                    8.3
  3am  █                      2.4
  4am  █                      3.0
  5am  ██                     4.0
  6am  █                      0
- 7am  ███                    8.7
+ 7am  ███                    8.2
  8am  ██████                 14.6
  9am  █████                  13.0
 10am  ██████                 15.8
@@ -70,8 +70,8 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 |--:|---|---|--:|--:|---|
 | 1 | `sneakerstacks` | Sneakers | 382 | 40.8 | `████████████████` |
 | 2 | `ripcityrips` | Trading Cards | 236 | 47.2 | `██████████` |
-| 3 | `slabsanddabs` | Trading Cards | 231 | 50.9 | `██████████` |
-| 4 | `pokeprospector` | Pokemon | 185 | 38.0 | `████████` |
+| 3 | `slabsanddabs` | Trading Cards | 231 | 49.6 | `██████████` |
+| 4 | `pokeprospector` | Pokemon | 185 | 39.2 | `████████` |
 | 5 | `charizardcorner` | Pokemon | 172 | 42.8 | `███████` |
 | 6 | `cardvaultbreaks` | Trading Cards | 172 | 45.2 | `███████` |
 | 7 | `gradedgoods` | Pokemon | 157 | 44.0 | `███████` |
@@ -88,9 +88,9 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 6,862 | `██████████████████` |
+| Trading Cards | 6,868 | `██████████████████` |
 | Sports Cards | 4,969 | `█████████████` |
-| Pokemon | 4,124 | `███████████` |
+| Pokemon | 4,123 | `███████████` |
 | Sneakers | 1,672 | `████` |
 | Comics | 1,434 | `████` |
 | Coins | 1,013 | `███` |
@@ -98,4 +98,4 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 ---
 
-<sub>Updated 2026-12-31 02:36 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2026-12-31 12:14 UTC · times shown in America/New_York · demo data</sub>
