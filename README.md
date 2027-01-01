@@ -8,7 +8,7 @@
 |---|---|
 | Biggest audience | **9pm** (880 viewers platform-wide) |
 | Most competition | **9pm** (15.8 shows live at once) |
-| Samples collected | **82** over 27.8 days |
+| Samples collected | **82** over 27.7 days |
 
 ## When to stream
 
@@ -20,7 +20,7 @@ Mon    ··                ····    ▒▒          ████  ▒▒
 Tue        ··                ░░··      ░░▒▒    ▓▓██  
 Wed  ▒▒··            ░░░░    ░░  ··    ▒▒▓▓▒▒  ▓▓    
 Thu    ░░··        ····      ░░  ░░  ░░    ▓▓▓▓      
-Fri  ▒▒··  ··        ····  ░░  ▒▒░░░░    ▒▒▓▓▒▒      
+Fri  ▒▒    ··        ····  ░░  ▒▒░░░░    ▒▒▓▓▒▒      
 Sat  ▓▓  ··  ····  ··  ··      ░░  ▒▒  ░░▓▓  ▓▓  ▓▓▒▒
 Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓  ▓▓  
 
@@ -39,10 +39,10 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 ```
 12am  ██████████████         36.3
- 1am  █████                  12.3
+ 1am  █████                  13.2
  2am  ███                    8.3
  3am  █                      2.4
- 4am  █                      3.0
+ 4am  █                      3.3
  5am  ██                     4.0
  6am  █                      0
  7am  ███                    8.2
@@ -72,7 +72,7 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 | 2 | `ripcityrips` | Trading Cards | 236 | 46.3 | `██████████` |
 | 3 | `slabsanddabs` | Trading Cards | 231 | 49.5 | `██████████` |
 | 4 | `pokeprospector` | Pokemon | 185 | 39.2 | `████████` |
-| 5 | `charizardcorner` | Pokemon | 172 | 46.2 | `███████` |
+| 5 | `charizardcorner` | Pokemon | 172 | 47.4 | `███████` |
 | 6 | `cardvaultbreaks` | Trading Cards | 172 | 44.4 | `███████` |
 | 7 | `gradedgoods` | Pokemon | 157 | 43.1 | `███████` |
 | 8 | `funkofinds` | Pop Culture | 132 | 32.0 | `██████` |
@@ -82,15 +82,15 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 | 12 | `coinsbykyle` | Coins | 103 | 36.6 | `████` |
 | 13 | `buckeyebreaks` | Sports Cards | 96 | 35.0 | `████` |
 | 14 | `comiccryptllc` | Comics | 95 | 36.4 | `████` |
-| 15 | `thehobbyhouse` | Trading Cards | 92 | 30.8 | `████` |
+| 15 | `thehobbyhouse` | Trading Cards | 92 | 31.5 | `████` |
 
 ## Where the audience is
 
 | Category | Viewer-samples | |
 |---|--:|---|
-| Trading Cards | 7,018 | `██████████████████` |
+| Trading Cards | 7,012 | `██████████████████` |
 | Sports Cards | 5,194 | `█████████████` |
-| Pokemon | 4,380 | `███████████` |
+| Pokemon | 4,374 | `███████████` |
 | Sneakers | 1,695 | `████` |
 | Comics | 1,529 | `████` |
 | Coins | 1,026 | `███` |
@@ -98,4 +98,4 @@ Sun  ░░            ··░░  ░░  ░░··    ░░  ██  ▓▓ 
 
 ---
 
-<sub>Updated 2027-01-01 01:22 UTC · times shown in America/New_York · demo data</sub>
+<sub>Updated 2027-01-01 09:41 UTC · times shown in America/New_York · demo data</sub>

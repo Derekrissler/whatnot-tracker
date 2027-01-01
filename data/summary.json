@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T01:22:08+00:00",
+ "generated": "2027-01-01T09:41:58+00:00",
  "tz": "America/New_York",
  "samples": 82,
- "days_covered": 27.8,
+ "days_covered": 27.7,
  "grid": [
   {
    "d": 0,
@@ -783,10 +783,10 @@
   {
    "d": 4,
    "h": 1,
-   "n": 1,
-   "shows": 2.0,
-   "viewers": 12.0,
-   "vps": 6.0
+   "n": 0,
+   "shows": 0,
+   "viewers": 0,
+   "vps": 0
   },
   {
    "d": 4,
@@ -807,9 +807,9 @@
   {
    "d": 4,
    "h": 4,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
+   "n": 1,
+   "shows": 0.0,
+   "viewers": 0.0,
    "vps": 0
   },
   {
@@ -1359,10 +1359,10 @@
   },
   {
    "h": 1,
-   "n": 5,
-   "shows": 2.6,
-   "viewers": 32.0,
-   "vps": 12.3
+   "n": 4,
+   "shows": 2.8,
+   "viewers": 37.0,
+   "vps": 13.2
   },
   {
    "h": 2,
@@ -1380,10 +1380,10 @@
   },
   {
    "h": 4,
-   "n": 2,
-   "shows": 0.5,
-   "viewers": 1.5,
-   "vps": 3.0
+   "n": 3,
+   "shows": 0.3,
+   "viewers": 1.0,
+   "vps": 3.3
   },
   {
    "h": 5,
@@ -1552,8 +1552,8 @@
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 46.2,
-   "shows": 35
+   "avg": 47.4,
+   "shows": 34
   },
   {
    "name": "cardvaultbreaks",
@@ -1622,14 +1622,14 @@
    "name": "thehobbyhouse",
    "category": "Trading Cards",
    "peak": 92,
-   "avg": 30.8,
-   "shows": 35
+   "avg": 31.5,
+   "shows": 34
   }
  ],
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 7018
+   "viewers": 7012
   },
   {
    "name": "Sports Cards",
@@ -1637,7 +1637,7 @@
   },
   {
    "name": "Pokemon",
-   "viewers": 4380
+   "viewers": 4374
   },
   {
    "name": "Sneakers",
