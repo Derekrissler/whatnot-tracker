@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T05:59:56+00:00",
+ "generated": "2027-01-02T13:35:04+00:00",
  "tz": "America/New_York",
  "samples": 83,
- "days_covered": 27.8,
+ "days_covered": 27.7,
  "grid": [
   {
    "d": 0,
@@ -1007,10 +1007,10 @@
   {
    "d": 5,
    "h": 5,
-   "n": 1,
-   "shows": 1.0,
-   "viewers": 4.0,
-   "vps": 4.0
+   "n": 0,
+   "shows": 0,
+   "viewers": 0,
+   "vps": 0
   },
   {
    "d": 5,
@@ -1031,10 +1031,10 @@
   {
    "d": 5,
    "h": 8,
-   "n": 0,
-   "shows": 0,
-   "viewers": 0,
-   "vps": 0
+   "n": 1,
+   "shows": 3.0,
+   "viewers": 25.0,
+   "vps": 8.3
   },
   {
    "d": 5,
@@ -1387,10 +1387,10 @@
   },
   {
    "h": 5,
-   "n": 2,
-   "shows": 0.5,
-   "viewers": 2.0,
-   "vps": 4.0
+   "n": 1,
+   "shows": 0.0,
+   "viewers": 0.0,
+   "vps": 0
   },
   {
    "h": 6,
@@ -1408,10 +1408,10 @@
   },
   {
    "h": 8,
-   "n": 6,
-   "shows": 2.2,
-   "viewers": 32.2,
-   "vps": 14.6
+   "n": 7,
+   "shows": 2.3,
+   "viewers": 31.1,
+   "vps": 13.5
   },
   {
    "h": 9,
@@ -1552,8 +1552,8 @@
    "name": "charizardcorner",
    "category": "Pokemon",
    "peak": 172,
-   "avg": 45.5,
-   "shows": 34
+   "avg": 46.8,
+   "shows": 33
   },
   {
    "name": "cardvaultbreaks",
@@ -1573,8 +1573,8 @@
    "name": "funkofinds",
    "category": "Pop Culture",
    "peak": 132,
-   "avg": 32.1,
-   "shows": 30
+   "avg": 31.2,
+   "shows": 31
   },
   {
    "name": "vintagevault614",
@@ -1587,8 +1587,8 @@
    "name": "thecardcave",
    "category": "Trading Cards",
    "peak": 112,
-   "avg": 40.2,
-   "shows": 30
+   "avg": 39.2,
+   "shows": 31
   },
   {
    "name": "pristinepulls",
@@ -1608,8 +1608,8 @@
    "name": "buckeyebreaks",
    "category": "Sports Cards",
    "peak": 96,
-   "avg": 33.6,
-   "shows": 38
+   "avg": 33.1,
+   "shows": 39
   },
   {
    "name": "comiccryptllc",
@@ -1629,15 +1629,15 @@
  "categories": [
   {
    "name": "Trading Cards",
-   "viewers": 6891
+   "viewers": 6899
   },
   {
    "name": "Sports Cards",
-   "viewers": 5288
+   "viewers": 5302
   },
   {
    "name": "Pokemon",
-   "viewers": 4374
+   "viewers": 4370
   },
   {
    "name": "Sneakers",
@@ -1653,7 +1653,7 @@
   },
   {
    "name": "Pop Culture",
-   "viewers": 963
+   "viewers": 966
   }
  ],
  "best_slots": [
